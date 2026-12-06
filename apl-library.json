@@ -1,0 +1,20 @@
+{
+  "name": "lumigo_core",
+  "package": "lumigo-core",
+  "version": "1.0.0",
+  "title": "مكتبة lumigo_core — مكتبة lumigo_core للغة APL للغة APL",
+  "description": "مكتبة lumigo_core للغة APL. كلمات عربية للغة APL تلف حزمة lumigo_core.",
+  "entry": "lumigo_core_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "lumigo-core"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "lumigo_core"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-lumigo_core"
+}
