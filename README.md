@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة lumigo_core للغة APL
 
 مكتبة lumigo_core للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `lumigo_core`.
